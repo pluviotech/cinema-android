@@ -1,6 +1,6 @@
 # Cinema for Android phones
 
-[Download Cinema-Android.apk](https://github.com/pluviotech/cinema-android/releases/latest/download/Cinema-Android.apk) · [Release notes for 1.1.5 (9)](https://github.com/pluviotech/cinema-android/releases/tag/android-mobile-1.1.5)
+[Download Cinema-Android.apk](https://github.com/pluviotech/cinema-android/releases/latest/download/Cinema-Android.apk) · [Release notes for 1.1.6 (10)](https://github.com/pluviotech/cinema-android/releases/tag/android-mobile-1.1.6)
 
 Cinema runs on ARM64 and ARMv7 phones with Android 7.0 or later. Sign in with a **free Cinema account** to open your library. Bring your own Stalker, Xtream Codes or M3U connection. No paid Cinema subscription is required.
 
